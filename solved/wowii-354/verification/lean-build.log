@@ -26,3 +26,7 @@ Checking Center354
 'graph354_centers_19_34' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking Refutation354
 'full_refutation354' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChainSeed354
+'ChainSeed354.root_and_neighborhood' does not depend on any axioms
+'ChainSeed354.seed_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainSeed354.root_radius' does not depend on any axioms

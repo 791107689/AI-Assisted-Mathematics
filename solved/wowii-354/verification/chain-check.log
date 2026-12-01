@@ -1,0 +1,7 @@
+m=2, n=68, gamma=26, components=30, centers=2
+m=3, n=102, gamma=39, components=45, centers=1
+m=4, n=136, gamma=52, components=60, centers=2
+m=5, n=170, gamma=65, components=75, centers=1
+m=6, n=204, gamma=78, components=90, centers=2
+m=7, n=238, gamma=91, components=105, centers=1
+m=8, n=272, gamma=104, components=120, centers=2

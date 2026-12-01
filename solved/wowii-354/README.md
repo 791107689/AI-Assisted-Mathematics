@@ -20,6 +20,8 @@ Every total dominating set contains the neighbor of every leaf. The resulting 13
 
 The path $0,1,2,3,4,34,19,23,25,29,30,32$ has length 11. Vertices 19 and 34 each have eccentricity 6. The midpoint property of tree diameters, or the [distance check](verification/check_witness.py), gives exactly these two centers. The open neighborhood of the twelve degree-two vertices consists of 0, 2, 4, 6, 8, 11, 12, 17, 18, 22, 23, 28, 29, 32, and 33. No listed edge joins two of them. The doubled inequality therefore reads $28\ge30$.
 
+A chain made from the 34-vertex seed has an additive shortfall that grows without bound. [Construction and proof](chains.md)
+
 ## Formal and computational verification
 
 [The final theorem](lean/Refutation354.lean) proves that the graph is a Mathlib tree and violates the doubled inequality. It suffices to prove a 14-element total dominating set exists, at least two vertices lie in the Mathlib center, and the induced open neighborhood has exactly 15 Mathlib connected components. The elementary argument above also gives the exact minimum.
