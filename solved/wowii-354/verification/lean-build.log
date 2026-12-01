@@ -1,0 +1,28 @@
+Checking Counterexample354_36
+'certificate_edge_count' does not depend on any axioms
+'certificate_d2' does not depend on any axioms
+'certificate_open_neighborhood' does not depend on any axioms
+'certificate_open_neighborhood_isolated' does not depend on any axioms
+'certificate_tds' does not depend on any axioms
+'certificate_packing' does not depend on any axioms
+'certificate_witness_sizes' does not depend on any axioms
+'certificate_numeric_failure' does not depend on any axioms
+'certificate_centers' does not depend on any axioms
+'certificate_connected' does not depend on any axioms
+Checking Full354
+'graph354_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Full354.lean:165:25: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at h
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'openN354_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'witnessD354_tds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Center354
+'graph354_diam_pair_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'graph354_center19_eccent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'graph354_center34_eccent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'graph354_centers_19_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Refutation354
+'full_refutation354' depends on axioms: [propext, Classical.choice, Quot.sound]

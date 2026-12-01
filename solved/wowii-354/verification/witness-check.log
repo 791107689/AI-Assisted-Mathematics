@@ -1,0 +1,4 @@
+36 vertices, 35 edges, connected. Diameter 11, centers 19 and 34.
+13 forced support vertices need at least one more vertex. Adding 19 suffices.
+12 degree-two vertices. Their open neighborhood induces 15 singleton components.
+Exact total domination number 14. The doubled catalogue bound would require 28 >= 30.
