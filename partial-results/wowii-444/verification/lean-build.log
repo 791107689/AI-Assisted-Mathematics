@@ -1,0 +1,19 @@
+Checking K4ProfileBound
+'K4Profile.incidentK4Count_le_choose_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K4Profile.neighbor_card_le_complement_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K4Profile.distinctK4Counts_le_of_dissociation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K4Profile.distinctK4Counts_le_alphaTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Lower444
+'Lower444.card_triangleCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lower444.score_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lower444.score_injective' depends on axioms: [propext]
+'Lower444.card_distinct_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LowerGraph444
+'LowerGraph444.G' depends on axioms: [propext, Classical.choice]
+'LowerGraph444.triangle_has_P' depends on axioms: [propext, Classical.choice]
+'LowerGraph444.triangle_has_Q' depends on axioms: [propext, Classical.choice]
+'LowerGraph444.triangle_has_Z' depends on axioms: [propext, Classical.choice]
+'LowerGraph444.z0_fourClique_iff' depends on axioms: [propext, Classical.choice]
+'LowerGraph444.z1_fourClique_iff' depends on axioms: [propext, Classical.choice]
+'LowerGraph444.z2_fourClique_iff' depends on axioms: [propext, Classical.choice]
+'LowerGraph444.routed_fourClique_types' depends on axioms: [propext, Classical.choice]

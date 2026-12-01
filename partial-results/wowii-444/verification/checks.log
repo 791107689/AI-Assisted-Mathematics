@@ -1,0 +1,5 @@
+m=2, vertices=15, core=7, distinct=12, external scores=0..7, certified shortfall >= -1
+m=3, vertices=39, core=12, distinct=34, external scores=0..26, certified shortfall >= 5
+m=4, vertices=81, core=17, distinct=74, external scores=0..63, certified shortfall >= 20
+m=5, vertices=147, core=22, distinct=136, external scores=0..124, certified shortfall >= 46
+m=6, vertices=243, core=27, distinct=230, external scores=0..215, certified shortfall >= 88

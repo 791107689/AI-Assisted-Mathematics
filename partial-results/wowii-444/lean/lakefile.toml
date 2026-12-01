@@ -1,0 +1,12 @@
+name = "WOWII444"
+version = "0.1.0"
+defaultTargets = ["Certificate"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "Certificate"
+roots = ["K4ProfileBound", "Lower444", "LowerGraph444"]
