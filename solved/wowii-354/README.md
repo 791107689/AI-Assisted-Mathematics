@@ -2,6 +2,8 @@
 
 **Result.** A tree with total domination number 14 has two centers and 15 components in the subgraph induced by the open neighborhood of its degree-two vertices. The proposed lower bound is 15.
 
+**Prior resolution.** The same 36-vertex tree already appeared in the public Lean work of vjdad4m/maths, up to relabeling. This entry supplies a reproduction. The [isomorphism checker](verification/check_prior.py) verifies the vertex correspondence against all 35 edges. [Earlier 36-vertex certificate](https://github.com/vjdad4m/maths/blob/main/graffiti-354/Counterexample354.lean)
+
 ## Catalogue statement
 
 For a tree $T$ on more than two vertices let $D_2$ be its set of degree-two vertices and $C$ the set of vertices of minimum eccentricity. Let $N(D_2)$ be the union of the open neighborhoods of vertices of $D_2$. The conjecture asserts
@@ -26,6 +28,6 @@ From this directory run **python verification/check_witness.py**. No external Py
 
 ## Prior work and attribution
 
-Gebendorfer's related result treats the closed neighborhood. The five-vertex example discussed there has two centers, two open-neighborhood components and total domination number two. It gives equality in the current half-coefficient statement. The 36-vertex construction adapts Feit's published tree. This entry establishes the counterexample and makes no claim of first discovery or minimum order. [Earlier discussion](https://github.com/google-deepmind/formal-conjectures/issues/7276) · [Closed-neighborhood formalization](https://github.com/google-deepmind/formal-conjectures/pull/7373) · [DeLaViña et al., 2009](https://www.uhd.edu/documents/academics/sciences/boca2009-dlpw.pdf)
+Gebendorfer's related result treats the closed neighborhood. The five-vertex example discussed there has two centers, two open-neighborhood components and total domination number two. It gives equality in the current half-coefficient statement. The 36-vertex construction adapts Feit's published tree. The earlier public certificate refutes the exact catalogue formula with this same tree. Minimum order remains unverified here. [Earlier discussion](https://github.com/google-deepmind/formal-conjectures/issues/7276) · [Closed-neighborhood formalization](https://github.com/google-deepmind/formal-conjectures/pull/7373) · [DeLaViña et al., 2009](https://www.uhd.edu/documents/academics/sciences/boca2009-dlpw.pdf)
 
 Codex agents proposed the modification, reconstructed the edge list, wrote the proof, programs and Lean formalization, and independently checked the catalogue alignment. The repository owner directed and authorized this work. The review is an AI review.

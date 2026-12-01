@@ -6,12 +6,12 @@ Verified proofs, counterexamples and ongoing investigations of graph conjectures
 
 | Conjecture | Outcome | Result |
 | --- | --- | --- |
-| [WOWII 354](solved/wowii-354/) | Counterexample | A 36-vertex tree has total domination number 14 and a proposed lower bound of 15. |
-| [WOWII 356](solved/wowii-356/) | Proof | Twice the average positive distance to the leaf set is a lower bound for total domination. |
+| [WOWII 354](solved/wowii-354/) | Reproduced counterexample | A 36-vertex tree has total domination number 14 and a proposed lower bound of 15. |
+| [WOWII 356](solved/wowii-356/) | Alternative proof | Twice the average positive distance to the leaf set is a lower bound for total domination. |
 
 **Repository totals** · 2 verified conjectures · 1 proof · 1 counterexample · 0 [partial results](partial-results/).
 
-Each solved entry records the source statement, definitions, mathematical argument, Lean sources, verification output and literature checks. The counts describe this repository's certificates. The catalogue maintainers track their own statuses. Publication priority for these certificates remains unconfirmed.
+Each solved entry records the source statement, definitions, mathematical argument, Lean sources, verification output and literature checks. The counts describe this repository's certificates. The catalogue maintainers track their own statuses. **Original catalogue resolutions claimed here: 0.** Both indexed conjectures had public Lean solutions before this project. The 354 witness is isomorphic to the earlier witness. Our 356 proof uses a different bound on the distance sum. [Earlier 36-vertex certificate](https://github.com/vjdad4m/maths/blob/main/graffiti-354/Counterexample354.lean) · [Earlier proof](https://github.com/vjdad4m/maths/blob/main/graffiti-356/Proof356.lean)
 
 ## Previously reported work
 

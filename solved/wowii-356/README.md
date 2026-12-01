@@ -2,6 +2,8 @@
 
 **Result.** For any tree $T$ with at least three vertices, its total domination number is at least twice the average positive distance to its leaf set. A tree has at most two centers, so this proves the catalogue inequality.
 
+**Prior resolution.** vjdad4m/maths published a Lean proof using chains rooted at the tree center and a lower bound from a diameter path. That argument also yields the factor-two bound. This entry gives an alternative proof using positive distance layers and the number of nonleaves. [Earlier proof](https://github.com/vjdad4m/maths/blob/main/graffiti-356/Proof356.lean)
+
 ## Catalogue statement
 
 Let $L$ be the leaf set, $C$ the center, $d(v)=\min_{\ell\in L}d_T(v,\ell)$, $q=|V(T)\setminus L|$, and $A=\sum_v d(v)$. UHD row 356 asks whether $\gamma_t(T)\ge |C|A/q$. Definition 109 excludes zero distances from the average, so the denominator counts exactly the nonleaves. A set totally dominates if every vertex has a neighbor in it. [UHD catalogue, row 356](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) · [Definitions 64, 94 and 109](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)
@@ -35,6 +37,6 @@ Conversely, for such a path on $2m$ nonleaves, the positive depths are $1,2,\ldo
 
 With Elan installed, change to **lean/**, run **lake exe cache get**, then **python verify.py**. From this conjecture directory run **python verification/check_trees.py --max-n 16** with NetworkX installed. The census covers all 32,506 nonisomorphic trees of orders 3–16, with 84 catalogue equalities. It compares its dynamic program to exhaustive vertex-subset search through order 9. [Census](verification/census.json) · [Build and axiom log](verification/lean-build.log) · [Source-alignment review](verification/review.md)
 
-A bounded search of the UHD catalogue, the 2009 paper, arXiv, GitHub issues and pull requests in Formal Conjectures, and Palomar did not identify a prior resolution of the exact statement. Credit for the domination lower bound belongs to Chellali and Haynes. Publication priority for the deduction and the equality classification remains unverified. [Formal Conjectures search](https://github.com/google-deepmind/formal-conjectures/issues?q=356+in%3Atitle) · [Palomar search](https://data.palomar-registry.org/api/v1/results?q=356)
+Expanded repository searches located a previous solution of the exact statement. Credit for that public proof belongs to vjdad4m/maths, and credit for the domination lower bound used here belongs to Chellali and Haynes. Priority for the equality characterization remains unverified. [Earlier proof](https://github.com/vjdad4m/maths/blob/main/graffiti-356/Proof356.lean) · [Formal Conjectures search](https://github.com/google-deepmind/formal-conjectures/issues?q=356+in%3Atitle) · [Palomar search](https://data.palomar-registry.org/api/v1/results?q=356)
 
 Codex agents derived the distance bound and equality classification, wrote the proof, enumeration and Lean code, and independently checked their agreement with the source. The repository owner directed and authorized this work. The review is an AI review.
