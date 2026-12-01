@@ -1,0 +1,76 @@
+{
+  "orders": [
+    {
+      "n": 3,
+      "trees": 1,
+      "equal": 0
+    },
+    {
+      "n": 4,
+      "trees": 2,
+      "equal": 1
+    },
+    {
+      "n": 5,
+      "trees": 3,
+      "equal": 1
+    },
+    {
+      "n": 6,
+      "trees": 6,
+      "equal": 2
+    },
+    {
+      "n": 7,
+      "trees": 11,
+      "equal": 2
+    },
+    {
+      "n": 8,
+      "trees": 23,
+      "equal": 4
+    },
+    {
+      "n": 9,
+      "trees": 47,
+      "equal": 4
+    },
+    {
+      "n": 10,
+      "trees": 106,
+      "equal": 6
+    },
+    {
+      "n": 11,
+      "trees": 235,
+      "equal": 6
+    },
+    {
+      "n": 12,
+      "trees": 551,
+      "equal": 9
+    },
+    {
+      "n": 13,
+      "trees": 1301,
+      "equal": 9
+    },
+    {
+      "n": 14,
+      "trees": 3159,
+      "equal": 12
+    },
+    {
+      "n": 15,
+      "trees": 7741,
+      "equal": 12
+    },
+    {
+      "n": 16,
+      "trees": 19320,
+      "equal": 16
+    }
+  ],
+  "trees": 32506,
+  "equal": 84
+}
